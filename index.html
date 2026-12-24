@@ -35,6 +35,12 @@ h1{font-size:var(--big);letter-spacing:-.02em;max-inline-size:17ch}
 .price{font-size:var(--mid);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.15}
 .when,.other{color:var(--soft);font-size:var(--small)}
 .other{padding-top:16px}
+#samples{padding-top:clamp(48px,7vw,88px);scroll-margin-top:8px;display:grid;gap:12px}
+#samples>h2{font-size:clamp(1.75rem,1.4rem + 1.4vw,2.5rem);letter-spacing:-.01em}
+.work{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.work li{max-inline-size:none;display:grid;gap:8px;align-content:start}
+.work img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.work h3{font-size:var(--mid);margin-top:8px}
 .terms{background:var(--tint);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,72px)}
 section.part{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:12px 40px;padding-block:32px;border-top:1px solid var(--line);scroll-margin-top:8px}
 section.part:first-child{border-top:0;padding-top:0}
@@ -45,6 +51,7 @@ section.part:last-child{padding-bottom:0}
 #contact a{display:inline-flex;align-items:center;min-height:44px}
 footer{padding-block:32px;font-size:var(--small);color:var(--soft)}
 @media (max-width:760px){
+.work{grid-template-columns:minmax(0,1fr);gap:36px}
 .jobs li{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
 .jobs li>div{grid-column:1/-1}
 .jobs .price{grid-column:2;grid-row:1}
@@ -55,7 +62,7 @@ section.part{grid-template-columns:minmax(0,1fr)}
 <body>
 <header class="wrap"><div class="top">
 <span class="name">Leo Builds</span>
-<nav aria-label="On this page"><a href="#refunds">Refunds</a><a href="#cancel">Cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
+<nav aria-label="On this page"><a href="#samples">Samples</a><a href="#refunds">Refunds</a><a href="#cancel">Cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <div class="wrap">
@@ -88,6 +95,14 @@ section.part{grid-template-columns:minmax(0,1fr)}
 </div><p class="price">US$10 to 20</p></li>
 </ul>
 <p class="other">Prices are in US dollars. Any other work gets its own fixed price in writing first.</p>
+<section id="samples"><h2>Samples</h2>
+<p>These are my own projects with invented businesses, not client work.</p>
+<ul class="work">
+<li><img src="samples/order-calculator.jpg" width="1200" height="750" loading="lazy" alt="Sod calculator: a lawn of 60 by 40 feet needs 6 pallets"><h3>Order calculator</h3><p>Visitors pick the shape of their lawn, set its size and see how many pallets to order.</p></li>
+<li><img src="samples/price-calculator.jpg" width="1200" height="750" loading="lazy" alt="Moving calculator: a two-bedroom move shows a price range of $750 to $1,200"><h3>Price calculator</h3><p>Visitors choose their home and see a planning range before they ask for a quote.</p></li>
+<li><img src="samples/wordpress-repair.jpg" width="1080" height="1048" loading="lazy" alt="Before: the form said sent, but nothing was saved. After: the request is saved as number 9, although the email failed"><h3>WordPress repair</h3><p>A contact form that lost messages. After the repair, the request is saved even when the email fails. The faults on this test site were planted.</p></li>
+<li><img src="samples/course.jpg" width="1160" height="576" loading="lazy" alt="Before: a plain slide with three points. After: the learner chooses what to say, and Sam answers"><h3>Interactive course</h3><p>A plain slide becomes a conversation. The learner chooses the words, and the other person answers.</p></li>
+</ul></section>
 </div>
 <div class="terms"><div class="wrap">
 <section class="part" id="how"><h2>How it works</h2><div>
