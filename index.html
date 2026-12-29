@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leo Builds: website repairs, subtitles and calculators</title>
-<meta property="og:title" content="Leo Builds: website repairs, subtitles and calculators">
-<meta property="og:description" content="Broken website, or subtitles out of sync? You know the price before you pay.">
-<meta name="description" content="Broken website, or subtitles out of sync? You know the price before you pay.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23174a3c'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<title>Leo Builds: brand design, video scripts and website repairs</title>
+<meta property="og:title" content="Leo Builds: brand design, video scripts and website repairs">
+<meta property="og:description" content="I design brands, write video scripts, make thumbnails, repair websites and put late subtitles right. You know the price before you pay.">
+<meta name="description" content="I design brands, write video scripts, make thumbnails, repair websites and put late subtitles right. You know the price before you pay.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f4e79'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#1b2623;--soft:#51605b;--green:#174a3c;--line:#cbd5d0;--tint:#eef3f0;
+:root{--ink:#1a1f24;--soft:#525d68;--green:#1f4e79;--line:#ccd4dc;--tint:#eff3f7;
 --small:.9375rem;--text:1.0625rem;--mid:1.375rem;--big:clamp(2.25rem,1.5rem + 3.2vw,3.75rem)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -27,7 +27,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-size:var(--sma
 .intro{padding-block:clamp(40px,7vw,80px) clamp(40px,6vw,64px);display:grid;gap:24px}
 h1{font-size:var(--big);letter-spacing:-.02em;max-inline-size:17ch}
 .mail{justify-self:start;display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:var(--green);color:#fff;border-radius:4px;font-weight:600;text-decoration:none}
-.mail:hover{background:#0f372c}
+.mail:hover{background:#163a5c}
 .jobs{list-style:none;padding:0;border-top:2px solid var(--ink)}
 .jobs li{max-inline-size:none;display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto;gap:8px 40px;padding-block:28px;border-bottom:1px solid var(--line)}
 .jobs .small{padding-left:1.25em;display:grid;gap:8px}
@@ -37,13 +37,18 @@ h1{font-size:var(--big);letter-spacing:-.02em;max-inline-size:17ch}
 .price{font-size:var(--mid);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.15}
 .when,.other{color:var(--soft);font-size:var(--small)}
 .other{padding-top:16px}
+.also{font-size:var(--mid);margin-top:48px;padding-bottom:16px}
+.work.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.group{font-size:1.75rem;margin-top:48px}
+.group+.work{margin-top:8px}
+.say{border-left:2px solid var(--green);padding-left:16px;font-size:1.25rem;line-height:1.45}
 #samples{padding-top:clamp(48px,7vw,88px);scroll-margin-top:8px;display:grid;gap:12px}
 #samples>h2{font-size:clamp(1.75rem,1.4rem + 1.4vw,2.5rem);letter-spacing:-.01em}
 .work{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
 .work li{max-inline-size:none;display:grid;gap:8px;align-content:start}
 .work img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .work h3{font-size:var(--mid);margin-top:8px}
-.terms{background:var(--tint);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,72px)}
+.terms{border-top:1px solid var(--line);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,72px)}
 section.part{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:12px 40px;padding-block:32px;border-top:1px solid var(--line);scroll-margin-top:8px}
 section.part:first-child{border-top:0;padding-top:0}
 section.part:last-child{padding-bottom:0}
@@ -53,7 +58,7 @@ section.part:last-child{padding-bottom:0}
 #contact a{display:inline-flex;align-items:center;min-height:44px}
 footer{padding-block:32px;font-size:var(--small);color:var(--soft)}
 @media (max-width:760px){
-.work{grid-template-columns:minmax(0,1fr);gap:36px}
+.work,.work.three{grid-template-columns:minmax(0,1fr);gap:36px}
 .jobs li{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
 .jobs li>div{grid-column:1/-1}
 .jobs .price{grid-column:2;grid-row:1}
@@ -64,26 +69,40 @@ section.part{grid-template-columns:minmax(0,1fr)}
 <body>
 <header class="wrap"><div class="top">
 <span class="name">Leo Builds</span>
-<nav aria-label="On this page"><a href="#samples">Samples</a><a href="#how">How it works</a><a href="#refunds">Refunds</a><a href="#cancel">Cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
+<nav aria-label="On this page"><a href="#samples">Work</a><a href="#how">How it works</a><a href="#refunds">Refunds</a><a href="#cancel">Cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <div class="wrap">
 <div class="intro">
-<h1>Website faults, late subtitles: I&nbsp;fix small things fast</h1>
-<p>I’m Leo, in Brazil. I develop my own tools with the latest AI, so small jobs get done fast. Tell me what you need. I’ll say if I can do it, and you know the price before you pay.</p>
-<a class="mail" href="mailto:leobuilds.dev@gmail.com?subject=Can%20you%20fix%20this%3F&amp;body=Hi%20Leo%2C%0D%0A%0D%0AWhat%27s%20wrong%2C%20or%20what%20I%20need%3A%20%0D%0AMy%20link%20%28if%20it%27s%20a%20website%29%3A%20%0D%0A">Tell me what you need</a>
+<h1>I&nbsp;design brands, write video scripts and repair websites</h1>
+<p>I’m Leo, in Brazil. I work with the latest AI tools and build some of my own. Tell me what you need. I’ll say if I can do it, and you know the price before you pay.</p>
+<a class="mail" href="mailto:leobuilds.dev@gmail.com?subject=A%20job%20for%20you&amp;body=Hi%20Leo%2C%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0AMy%20link%2C%20if%20there%20is%20one%3A%20%0D%0AWhen%20I%20need%20it%3A%20%0D%0A">Tell me what you need</a>
 <p class="when">Or write to leobuilds.dev@gmail.com</p>
 </div>
 <ul class="jobs">
+<li><h2>Brand design</h2><div>
+<p>Your name as a logo, your colors and your type, shown on the things you’ll use: a business card, a label, a web page.</p>
+<p>You also get a short page of rules, so the next flyer still looks like yours.</p>
+</div><p class="price">Price by job</p></li>
+<li><h2>Video scripts</h2><div>
+<p>Documentaries for YouTube, and short films that launch a product. I write them to be spoken.</p>
+<p>A documentary script comes with links to its sources. A launch script has the picture and the words side by side, so an animator or director can start from the page.</p>
+</div><p class="price">Price by job</p></li>
+<li><h2>Thumbnails</h2><div>
+<p>Send me the title of your video. I look for the one picture that tells it, and add a few words people can read on a phone.</p>
+<p>If I use somebody’s photo, its license allows it. You get the credit line when one is needed.</p>
+</div><p class="price">Price by job</p></li>
 <li><h2>Website repair</h2><div>
 <p>A menu that won’t open on a phone. Text running off the screen. A button that does nothing. You send me the site’s HTML, CSS or JavaScript files and get them back repaired, with before and after screenshots.</p>
 <p>US$25 for one fix. US$100 for up to five on up to three pages of one site, done within 5 business days once I have the files. If something isn’t right, I’ll go back and correct it.</p>
-<p class="when">I don’t work on WordPress, Wix or Shopify sites.</p>
 </div><p class="price">From US$25</p></li>
 <li><h2>Subtitles in sync</h2><div>
 <p>Your subtitles run ahead of the voice, or always a little behind it. Send me the SRT or VTT file, and you get it back with the words on screen when they’re spoken. I don’t change the wording.</p>
 <p>For one file and up to 10 minutes of video, done within 1 day after I have your file and the payment. It works when the subtitles are off by the same amount all the way through.</p>
 </div><p class="price">US$15</p></li>
+</ul>
+<h2 class="also">Two more things, at a fixed price</h2>
+<ul class="jobs">
 <li><h2>Order calculator</h2><div>
 <p>Let customers see their price before they call. They pick a material, enter how much they need and get the total, for pickup or delivery.</p>
 <p>For yards that sell mulch, gravel, soil or stone by the cubic yard and the scoop. I build the calculator, and you get one block to paste into your page, within 5 business days once I have your prices.</p>
@@ -94,22 +113,42 @@ section.part{grid-template-columns:minmax(0,1fr)}
 <p class="when">For public pages, not online shops.</p>
 </div><p class="price">US$60</p></li>
 </ul>
-<section id="samples"><h2>What it looks like</h2>
-<p>These are demos with invented businesses, not client work.</p>
+<section id="samples"><h2>Work to look at</h2>
+<p>I made all of these as samples, not for clients. The furniture makers and the launch products are invented. The aircraft and their story are real, but Boeing and the airlines have nothing to do with these samples.</p>
+<h3 class="group">Brand design</h3>
 <ul class="work">
-<li><img src="samples/repair.jpg" width="1600" height="1200" loading="lazy" alt="Before: on a phone, the menu covers the page and the headline is cut off. After: both are right."><h3>A phone page that works again</h3><p>Two fixes: the menu and the headline.</p></li>
+<li><img src="samples/elmsund-brand.jpg" width="1400" height="934" loading="lazy" alt="Elmsund brand page: the name in a serif typeface, a long wooden bench on white, wood, curtain light, typefaces and colors."><h3>Elmsund, a quiet furniture maker</h3><p>“Solid wood, left alone.” One piece, one light, few words. The brown on the buttons comes from the wood.</p></li>
+<li><img src="samples/elmsund-website.jpg" width="1400" height="934" loading="lazy" alt="Elmsund website on a computer and a phone, and the name burnt into wood."><h3>Elmsund on the web, and in wood</h3><p>The shop page on a computer and a phone.</p></li>
+<li><img src="samples/oddmere-brand.jpg" width="1400" height="934" loading="lazy" alt="Oddmere brand page: the name in heavy wide letters, a table, a chair and a stool on white, colors and instruction leaflets."><h3>Oddmere, a loud furniture maker</h3><p>Every text says one true thing about the piece, then the price. “Three legs don’t wobble.”</p></li>
+<li><img src="samples/oddmere-website.jpg" width="1400" height="934" loading="lazy" alt="Oddmere website on a computer and a phone, and the name on a delivery truck."><h3>Oddmere on the web, and on a truck</h3><p>I didn’t make the furniture. It comes from free photos, most of them of old museum pieces.</p></li>
+</ul>
+<h3 class="group">Video scripts</h3>
+<ul class="work">
+<li><img src="samples/script-boeing.jpg" width="1090" height="818" loading="lazy" alt="First page of the script: On May 23rd, 2006, thousands of workers, retirees and guests came to a Boeing factory in Long Beach, California, to say goodbye."><h3>The Unwanted Boeing That Delta Couldn’t Resist</h3><p>A documentary script about the Boeing 717, with 27 linked sources. <a href="documentary-script/Sample-Script-Boeing-717.pdf">Read the script (PDF)</a></p></li>
+<li><p class="say">“An actor gets weeks of rehearsal. Your agent got a Tuesday afternoon.”</p><p class="say">“The power isn’t missing. It’s just early.”</p><h3>Two launch film scripts</h3><p>Wingside is a place to test AI support agents, 68 seconds. Cornerwatt is one battery for a whole street, 62 seconds and a cat. <a href="launch-scripts/">Read both scripts</a></p></li>
+</ul>
+<h3 class="group">Thumbnails</h3>
+<ul class="work three">
+<li><img src="samples/thumb-not-round.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a jet engine with a flat lower edge, and the words not round."></li>
+<li><img src="samples/thumb-cargo.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a Boeing 747 and the words built for cargo."></li>
+<li><img src="samples/thumb-88-jets.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a Delta Boeing 717 on a runway under the words 88 unwanted jets."><p class="when">Photo: Coldstreamer20, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, edited.</p></li>
+</ul>
+<h3 class="group">Repairs and small tools</h3>
+<ul class="work">
+<li><img src="samples/repair.jpg" width="1400" height="1050" loading="lazy" alt="Before: on a phone, the menu covers the page and the headline is cut off. After: both are right."><h3>A phone page that works again</h3><p>Two fixes: the menu and the headline.</p></li>
 <li><img src="samples/subtitles.jpg" width="1000" height="750" loading="lazy" alt="Syrup is poured over pancakes. Before, 8 seconds late: &quot;First, slice the strawberries.&quot; Fixed: &quot;Now pour the syrup.&quot;"><h3>Late subtitles, back in time with the voice</h3></li>
 <li><img src="samples/calculator.png" width="1200" height="900" loading="lazy" alt="Calculator: 6 cubic yards of brown mulch, delivered 8 miles away, cost $305.00"><h3>A price in seconds</h3><p>Six yards of mulch, delivered eight miles away: $305.</p></li>
-</ul></section>
+</ul>
+</section>
 </div>
 <div class="terms"><div class="wrap">
 <section class="part" id="how"><h2>How it works</h2><div>
 <ol>
-<li>Tell me what’s bugging you and send the link or the file. Please don’t send passwords.</li>
-<li>I tell you what I can fix, what it costs and when it’s done. You get it in writing.</li>
+<li>Tell me what you need and send the link or the file, if there is one. Please don’t send passwords.</li>
+<li>I tell you what I can do, what it costs and when it’s done. You get it in writing.</li>
 <li>If you say yes, you pay online and I get to work.</li>
 </ol>
-<p>Leo Builds is one person in Brazil. I do the work, with AI tools I develop for it. Every file is tested before you get it, and I’m responsible for the result.</p>
+<p>Leo Builds is one person in Brazil. I do the work, and I’m responsible for the result. Website repairs and subtitle files are tested before you get them.</p>
 </div></section>
 <section class="part" id="refunds"><h2>Refunds and disputes</h2><div>
 <ul>
@@ -140,6 +179,6 @@ section.part{grid-template-columns:minmax(0,1fr)}
 </div></section>
 </div></div>
 </main>
-<footer class="wrap"><p>Leo Builds, Brazil. Last updated 28 December 2026.</p></footer>
+<footer class="wrap"><p>Leo Builds, Brazil. Last updated 29 December 2026.</p></footer>
 </body>
 </html>
