@@ -54,4 +54,23 @@ if(sets.length){
  b.onclick=function(){stopped=!stopped;b.textContent=stopped?'Let the pictures move':'Pause the pictures';if(stopped&&stage)stage.classList.remove('run');if(!stopped)state.forEach(function(s){s.picked=false})};
  var put=function(){b.hidden=calm.matches};put();calm.addEventListener('change',put);head.appendChild(b);
 }
+/* 3. Cards and pictures that grow under the mouse. Which one grows is decided by where they are at rest, never by where they are
+   while they move: a moving edge could slide away from under the mouse, and the pictures would flicker. In a gap nothing changes. */
+var groups=[['.wall','a'],['.svc','li'],['.steps','li']].map(function(g){var el=document.querySelector(g[0]);return el&&{el:el,items:all(g[1],el),on:null,rest:null}}).filter(Boolean),mouse=null;
+if(groups.length){
+ var at=function(e){var x=0,y=0,w=e.offsetWidth,h=e.offsetHeight;for(;e;e=e.offsetParent){x+=e.offsetLeft;y+=e.offsetTop}return{x:x,y:y,r:x+w,b:y+h}};
+ var rest=function(g){g.el.classList.add('still');if(g.on)g.on.classList.remove('on');g.el.offsetWidth;var o=at(g.el);
+  g.rest=g.items.map(function(i){var a=at(i);return{x:a.x-o.x,y:a.y-o.y,r:a.r-o.x,b:a.b-o.y}});
+  if(g.on)g.on.classList.add('on');g.el.offsetWidth;g.el.classList.remove('still')};
+ var grow=function(g,i){if(g.on==i)return;if(g.on)g.on.classList.remove('on');g.on=i;if(i)i.classList.add('on')};
+ var look=function(){groups.forEach(function(g){if(!mouse)return grow(g,null);if(!g.rest)rest(g);
+  var o=g.el.getBoundingClientRect(),x=mouse[0]-o.left,y=mouse[1]-o.top,R=g.rest,hit=-1,inside=false;
+  R.forEach(function(r,n){if(x>=r.x&&x<r.r&&y>=r.y&&y<r.b)hit=n});
+  if(hit<0)inside=x>=Math.min.apply(0,R.map(function(r){return r.x}))&&x<Math.max.apply(0,R.map(function(r){return r.r}))&&y>=Math.min.apply(0,R.map(function(r){return r.y}))&&y<Math.max.apply(0,R.map(function(r){return r.b}));
+  if(hit>=0)grow(g,g.items[hit]);else if(!inside)grow(g,null)})};
+ addEventListener('pointermove',function(e){mouse=e.pointerType=='mouse'?[e.clientX,e.clientY]:null;look()},{passive:true});
+ addEventListener('scroll',function(){if(mouse)look()},{passive:true});
+ document.documentElement.addEventListener('pointerleave',function(){mouse=null;look()});
+ var again=function(){groups.forEach(function(g){g.rest=null})};addEventListener('resize',again);addEventListener('load',again);if(document.fonts)document.fonts.ready.then(again);
+}
 })();
