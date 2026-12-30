@@ -1,0 +1,15 @@
+/* Tokens: one Figma variable each. */
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/Schibsted.ttf);font-weight:400 900}
+@font-face{font-family:"Caprasimo";src:url(fonts/Caprasimo.ttf)}
+@font-face{font-family:"Bagel Fat One";src:url(fonts/Bagel.ttf)}
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/Bricolage.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Cormorant;src:url(fonts/Cormorant.ttf);font-weight:300 700}
+@font-face{font-family:Jost;src:url(fonts/Jost.ttf);font-weight:100 900}
+:root{
+/* colours: page */ --white:#FFFFFF;--ink:#141414;--grey-on-ink:#BDBDBD;--grey:#4A4A4A;--line:#D9D9D9;--accent:#D9300F;--accent-dark:#B52407;
+/* colours: inside the ads only */ --auberlin-ink:#1C1917;--migalou-brown:#2A1509;--migalou-blue:#1F55CF;--noddle-green:#0F4A35;--noddle-pink:#FFC4CB;
+/* type sizes */ --display:124px;--closing:112px;--statement:90px;--h2:76px;--big:56px;--h3:40px;--name:26px;--lead:24px;--body:18px;--small:16px;
+/* spaces */ --s8:8px;--s12:12px;--s16:16px;--s24:24px;--s36:36px;--s48:48px;--s64:64px;--s88:88px;--s144:144px;
+/* layout */ --margin:48px;--gap:24px;--section:160px}
+@media(max-width:1200px){:root{--display:92px;--closing:84px;--statement:70px;--h2:60px;--big:44px;--h3:32px;--lead:20px;--section:136px}}
+@media(max-width:800px){:root{--display:49px;--closing:49px;--statement:41px;--h2:41px;--big:28px;--h3:29px;--lead:20px;--body:17px;--margin:20px;--gap:12px;--section:104px}}

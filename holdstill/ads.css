@@ -1,0 +1,30 @@
+/* Ad components. All sizes in cqw, so one component works at every width. */
+.ad{container-type:inline-size;position:relative;overflow:hidden;background:#eee;flex:none}
+.ad>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ad p{position:absolute;margin:0}
+.r45{aspect-ratio:4/5}.r916{aspect-ratio:9/16}.r11{aspect-ratio:1}.r125{aspect-ratio:12/5}
+.aub{background:#fff;color:var(--auberlin-ink)}.aub .mark{font:500 4.7cqw/1 Cormorant;letter-spacing:.2em}
+.aub.post img{height:88.2%}.aub.post .mark{left:0;right:0;bottom:5cqw;text-align:center;text-indent:.2em}
+.aub.story,.aub.wide{color:#fff}.aub.story .shade{position:absolute;inset:58% 0 0;background:linear-gradient(transparent,rgba(24,9,6,.62) 45%,rgba(24,9,6,.84))}
+.aub.story .mark{left:8.4cqw;top:10cqw;font-size:6cqw}.aub.story .head{left:8cqw;bottom:16.5cqw;font:400 16cqw/.88 Cormorant;letter-spacing:-.015em}
+.aub.story .link{left:8.4cqw;bottom:7cqw;font:400 4.6cqw/1 Jost;border-bottom:1px solid;padding-bottom:1.2cqw}
+.aub.wide .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,9,6,.5),rgba(24,9,6,0) 42%)}
+.aub.wide .mark{left:5cqw;top:4cqw;font-size:2.2cqw}.aub.wide .head{left:4.6cqw;top:25cqw;font:400 6.4cqw/1 Cormorant;letter-spacing:-.015em}.aub.wide .link{left:5cqw;top:33.4cqw;font:400 1.6cqw/1 Jost;border-bottom:1px solid;padding-bottom:.4cqw}
+.mig{color:#fff;background:var(--migalou-brown)}.mig .shade{position:absolute;inset:0;background:linear-gradient(transparent 24%,rgba(28,12,3,.46) 50%,rgba(28,12,3,.74) 94%)}
+
+.mig .small{font:700 9cqw/1.05 "Bricolage Grotesque";font-stretch:80%}.mig .head{font:800 30cqw/.82 "Bricolage Grotesque";font-stretch:75%;letter-spacing:-.012em}
+.mig .mark{right:6cqw;bottom:6cqw;font:400 7.4cqw/1 "Caprasimo"}
+.mig .small{left:6.4cqw}.mig .head{left:6cqw}
+.mig.top{background:var(--migalou-blue)}.mig.top .shade{display:none}.mig.top>img{inset:auto 0 0;height:44%;object-position:50% 90%}.mig.top .head{font-size:26.5cqw}.mig.top .small{font-size:7.4cqw;line-height:1.1}.mig.top .mark{font-size:6.1cqw;top:59.6cqw;bottom:auto;font-size:7.6cqw}
+@container (max-width:500px){.aub.wide .mark{font-size:3.4cqw}.aub.wide .head{font-size:9.4cqw;top:22cqw}.aub.wide .link{font-size:3.1cqw;top:33.6cqw}}
+.aub.story::before{content:"";position:absolute;z-index:1;inset:0 0 72%;background:linear-gradient(rgba(24,9,6,.42),transparent)}.aub.story p{z-index:2}
+.r43{aspect-ratio:4/3}.dog{color:var(--noddle-green);background:var(--noddle-pink)}.dog .mark,.dog .head{font-family:"Bagel Fat One"}.dog .mark{font-size:6cqw;line-height:1}.dog .head{font-size:12.4cqw;line-height:.98}
+.dog.r45 .mark{right:6cqw;bottom:6cqw;font-size:6cqw;line-height:1.05;text-align:right}.dog.r45 .head,.dog.r11 .head{left:5.8cqw;top:6cqw;font-size:11.6cqw;line-height:.96}.dog.r916 .mark{left:7cqw;top:8cqw;font-size:5cqw}.dog.r916 .head{left:6.8cqw;top:16.5cqw;font-size:12.2cqw}
+.aub.story.r45 img{object-position:50% 100%}.aub.story.r45 .head{font-size:12.6cqw;bottom:15cqw}
+.dog.r43 .mark{left:5.5cqw;top:5cqw;font-size:3.6cqw}.dog.r43 .head{left:5.25cqw;top:15.4cqw;font-size:10.75cqw;line-height:1}
+/* small ads on the phone: nothing under 11 px */
+@container (max-width:240px){.aub.story .mark{font-size:7.6cqw}.aub.story .link{font-size:7cqw}.aub.story .head{bottom:20cqw}.aub.post .mark{font-size:7cqw;bottom:4cqw}.dog.r45 .mark{font-size:7.2cqw}}
+
+.aub.card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(28,14,8,.72),rgba(28,14,8,.3) 16%,transparent 32%)}.aub.card>p{z-index:1}
+.dog.r11 .head{font-size:10cqw;top:5cqw}
+@container (max-width:240px){.aub.story.card.r45 .head{bottom:19cqw}.aub.story.card .link{font-size:5.8cqw}}
