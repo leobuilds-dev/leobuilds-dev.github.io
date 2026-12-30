@@ -1,184 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leo Builds: brand design, video scripts and website repairs</title>
-<meta property="og:title" content="Leo Builds: brand design, video scripts and website repairs">
-<meta property="og:description" content="I design brands, write video scripts, make thumbnails, repair websites and put late subtitles right. You know the price before you pay.">
-<meta name="description" content="I design brands, write video scripts, make thumbnails, repair websites and put late subtitles right. You know the price before you pay.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f4e79'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
-<style>
-:root{--ink:#1a1f24;--soft:#525d68;--green:#1f4e79;--line:#ccd4dc;--tint:#eff3f7;
---small:.9375rem;--text:1.0625rem;--mid:1.375rem;--big:clamp(2.25rem,1.5rem + 3.2vw,3.75rem)}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font:var(--text)/1.55 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff}
-.wrap{max-width:68rem;margin-inline:auto;padding-inline:clamp(1.25rem,5vw,3rem)}
-a{color:var(--green);text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #d98a1f;outline-offset:3px}
-p,li{max-inline-size:62ch;text-wrap:pretty}
-h1,h2,h3{line-height:1.15;text-wrap:balance}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:12px;border-bottom:1px solid var(--line)}
-.name{font-weight:700;font-size:var(--mid);color:var(--green)}
-nav{display:flex;flex-wrap:wrap;gap:0 clamp(12px,4vw,24px)}
-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:var(--small)}
-.intro{padding-block:clamp(40px,7vw,80px) clamp(40px,6vw,64px);display:grid;gap:24px}
-h1{font-size:var(--big);letter-spacing:-.02em;max-inline-size:17ch}
-.mail{justify-self:start;display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:var(--green);color:#fff;border-radius:4px;font-weight:600;text-decoration:none}
-.mail:hover{background:#163a5c}
-.jobs{list-style:none;padding:0;border-top:2px solid var(--ink)}
-.jobs li{max-inline-size:none;display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto;gap:8px 40px;padding-block:28px;border-bottom:1px solid var(--line)}
-.jobs .small{padding-left:1.25em;display:grid;gap:8px}
-.jobs .small li{display:list-item;padding:0;border:0}
-.jobs h2{font-size:var(--mid)}
-.jobs div{display:grid;gap:8px}
-.price{font-size:var(--mid);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.15}
-.when,.other{color:var(--soft);font-size:var(--small)}
-.other{padding-top:16px}
-.also{font-size:var(--mid);margin-top:48px;padding-bottom:16px}
-.work.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.group{font-size:1.75rem;margin-top:48px}
-.group+.work{margin-top:8px}
-.say{border-left:2px solid var(--green);padding-left:16px;font-size:1.25rem;line-height:1.45}
-#samples{padding-top:clamp(48px,7vw,88px);scroll-margin-top:8px;display:grid;gap:12px}
-#samples>h2{font-size:clamp(1.75rem,1.4rem + 1.4vw,2.5rem);letter-spacing:-.01em}
-.work{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
-.work li{max-inline-size:none;display:grid;gap:8px;align-content:start}
-.work img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.work h3{font-size:var(--mid);margin-top:8px}
-.terms{border-top:1px solid var(--line);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,72px)}
-section.part{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:12px 40px;padding-block:32px;border-top:1px solid var(--line);scroll-margin-top:8px}
-section.part:first-child{border-top:0;padding-top:0}
-section.part:last-child{padding-bottom:0}
-.part h2{font-size:var(--mid)}
-.part>div{display:grid;gap:12px}
-.part ul,.part ol{padding-left:1.25em;display:grid;gap:8px}
-#contact a{display:inline-flex;align-items:center;min-height:44px}
-footer{padding-block:32px;font-size:var(--small);color:var(--soft)}
-@media (max-width:760px){
-.work,.work.three{grid-template-columns:minmax(0,1fr);gap:36px}
-.jobs li{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
-.jobs li>div{grid-column:1/-1}
-.jobs .price{grid-column:2;grid-row:1}
-section.part{grid-template-columns:minmax(0,1fr)}
-}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leo Builds: brands, websites, thumbnails and video scripts</title>
+<meta name="description" content="See the work and the prices, and tell me what you need.">
+<meta property="og:title" content="Leo Builds: brands, websites, thumbnails and video scripts">
+<meta property="og:description" content="See the work and the prices, and tell me what you need.">
+<meta property="og:image" content="https://leobuilds-dev.github.io/img/share.jpg">
+<meta property="og:url" content="https://leobuilds-dev.github.io/">
+<link rel="canonical" href="https://leobuilds-dev.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b6148'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/HostGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap"><div class="top">
-<span class="name">Leo Builds</span>
-<nav aria-label="On this page"><a href="#samples">Work</a><a href="#how">How it works</a><a href="#refunds">Refunds</a><a href="#cancel">Cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
-</div></header>
-<main>
-<div class="wrap">
-<div class="intro">
-<h1>I&nbsp;design brands, write video scripts and repair websites</h1>
-<p>I’m Leo, in Brazil. We develop our own AI tools and scripts for our workflow, and test the results before you get them. Tell me what you need. I’ll say if I can do it, and you know the price before you pay.</p>
-<a class="mail" href="mailto:leobuilds.dev@gmail.com?subject=A%20job%20for%20you&amp;body=Hi%20Leo%2C%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0AMy%20link%2C%20if%20there%20is%20one%3A%20%0D%0AWhen%20I%20need%20it%3A%20%0D%0A">Tell me what you need</a>
-<p class="when">Or write to leobuilds.dev@gmail.com</p>
-</div>
-<ul class="jobs">
-<li><h2>Brand design</h2><div>
-<p>Your name as a logo, your colors and your type, shown on the things you’ll use: a business card, a label, a web page.</p>
-<p>You also get a short page of rules, so the next flyer still looks like yours.</p>
-</div><p class="price">Price by job</p></li>
-<li><h2>Video scripts</h2><div>
-<p>Documentaries for YouTube, and short films that launch a product. I write them to be spoken.</p>
-<p>A documentary script comes with links to its sources. A launch script has the picture and the words side by side, so an animator or director can start from the page.</p>
-</div><p class="price">Price by job</p></li>
-<li><h2>Thumbnails</h2><div>
-<p>Send me the title of your video. I look for the one picture that tells it, and add a few words people can read on a phone.</p>
-<p>If I use somebody’s photo, its license allows it. You get the credit line when one is needed.</p>
-</div><p class="price">Price by job</p></li>
-<li><h2>Website repair</h2><div>
-<p>A menu that won’t open on a phone. Text running off the screen. A button that does nothing. You send me the site’s HTML, CSS or JavaScript files and get them back repaired, with before and after screenshots.</p>
-<p>US$25 for one fix. US$100 for up to five on up to three pages of one site, done within 5 business days once I have the files. If something isn’t right, I’ll go back and correct it.</p>
-</div><p class="price">From US$25</p></li>
-<li><h2>Subtitles in sync</h2><div>
-<p>Your subtitles run ahead of the voice, or always a little behind it. Send me the SRT or VTT file, and you get it back with the words on screen when they’re spoken. I don’t change the wording.</p>
-<p>For one file and up to 10 minutes of video, done within 1 day after I have your file and the payment. It works when the subtitles are off by the same amount all the way through.</p>
-</div><p class="price">US$15</p></li>
-</ul>
-<h2 class="also">Two more things, at a fixed price</h2>
-<ul class="jobs">
-<li><h2>Order calculator</h2><div>
-<p>Let customers see their price before they call. They pick a material, enter how much they need and get the total, for pickup or delivery.</p>
-<p>For yards that sell mulch, gravel, soil or stone by the cubic yard and the scoop. I build the calculator, and you get one block to paste into your page, within 5 business days once I have your prices.</p>
-</div><p class="price">US$150</p></li>
-<li><h2>Website check</h2><div>
-<p>Not sure what’s broken? Up to 10 pages of your site get checked, and you get a list of the problems: dead links, old dates, wrong contacts, pages that don’t fit a phone. For each one, you get the exact correction.</p>
-<p>You have it within 3 business days after payment.</p>
-<p class="when">For public pages, not online shops.</p>
-</div><p class="price">US$60</p></li>
-</ul>
-<section id="samples"><h2>Work</h2>
-<p>Demos for you to look at. The furniture makers and the launch products are invented concepts. The aircraft and their story are real, but Boeing and the airlines have nothing to do with these samples.</p>
-<h3 class="group">Brand design</h3>
-<ul class="work">
-<li><img src="samples/elmsund-brand.jpg" width="1400" height="934" loading="lazy" alt="Elmsund brand page: the name in a serif typeface, a long wooden bench on white, wood, curtain light, typefaces and colors."><h3>Elmsund, a quiet furniture maker</h3><p>“Solid wood, left alone.” One piece, one light, few words. The brown on the buttons comes from the wood.</p></li>
-<li><img src="samples/elmsund-website.jpg" width="1400" height="934" loading="lazy" alt="Elmsund website on a computer and a phone, and the name burnt into wood."><h3>Elmsund on the web, and in wood</h3><p>The shop page on a computer and a phone.</p></li>
-<li><img src="samples/oddmere-brand.jpg" width="1400" height="934" loading="lazy" alt="Oddmere brand page: the name in heavy wide letters, a table, a chair and a stool on white, colors and instruction leaflets."><h3>Oddmere, a loud furniture maker</h3><p>Every text says one true thing about the piece, then the price. “Three legs don’t wobble.”</p></li>
-<li><img src="samples/oddmere-website.jpg" width="1400" height="934" loading="lazy" alt="Oddmere website on a computer and a phone, and the name on a delivery truck."><h3>Oddmere on the web, and on a truck</h3><p>I didn’t make the furniture. It comes from free photos, most of them of old museum pieces.</p></li>
-</ul>
-<h3 class="group">Video scripts</h3>
-<ul class="work">
-<li><img src="samples/script-boeing.jpg" width="1090" height="818" loading="lazy" alt="First page of the script: On May 23rd, 2006, thousands of workers, retirees and guests turned out at a Boeing factory in Long Beach, California, to see off two small jets."><h3>The Unwanted Boeing That Delta Couldn’t Resist</h3><p>A documentary script about the Boeing 717, with 27 linked sources. <a href="documentary-script/Sample-Script-Boeing-717.pdf">Read the script (PDF)</a></p></li>
-<li><p class="say">“You’d never send an actor on without a rehearsal. How long did you test your agent for, an afternoon?”</p><p class="say">“Cook dinner on lunchtime sun.”</p><h3>Two launch film scripts</h3><p>Wingside is a place to test AI support agents, 68 seconds. Cornerwatt is one battery for a whole street, 62 seconds and a cat. <a href="launch-scripts/">Read both scripts</a></p></li>
-</ul>
-<h3 class="group">Thumbnails</h3>
-<ul class="work three">
-<li><img src="samples/thumb-not-round.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a jet engine with a flat lower edge, and the words not round."></li>
-<li><img src="samples/thumb-cargo.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a Boeing 747 and the words built for cargo."></li>
-<li><img src="samples/thumb-88-jets.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: a Delta Boeing 717 on a runway under the words 88 unwanted jets."><p class="when">Photo: Coldstreamer20, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, edited.</p></li>
-</ul>
-<h3 class="group">Repairs and small tools</h3>
-<ul class="work">
-<li><img src="samples/repair.jpg" width="1400" height="1050" loading="lazy" alt="Before: on a phone, the menu covers the page and the headline is cut off. After: both are right."><h3>A phone page that works again</h3><p>Two fixes: the menu and the headline.</p></li>
-<li><img src="samples/subtitles.jpg" width="1000" height="750" loading="lazy" alt="Syrup is poured over pancakes. Before, 8 seconds late: &quot;First, slice the strawberries.&quot; Fixed: &quot;Now pour the syrup.&quot;"><h3>Late subtitles, back in time with the voice</h3></li>
-<li><img src="samples/calculator.png" width="1200" height="900" loading="lazy" alt="Calculator: 6 cubic yards of brown mulch, delivered 8 miles away, cost $305.00"><h3>A price in seconds</h3><p>Six yards of mulch, delivered eight miles away: $305.</p></li>
-</ul>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="name" href="./">Leo Builds</a><nav aria-label="Main"><a href="./#services">Services</a><a href="./#work">Portfolio</a><a href="./#how">How it works</a><a href="contact/">Contact</a></nav></header>
+<main id="main">
+<section class="open">
+<div class="say"><h1 aria-label="Let’s make your business look its best."><span class="wd"><span style="--i:0">Let’s</span></span> <span class="wd"><span style="--i:1">make</span></span> <span class="wd"><span style="--i:2">your</span></span> <span class="wd"><span style="--i:3">business</span></span> <span class="wd"><span style="--i:4">look</span></span> <span class="wd"><span style="--i:5">its</span></span> <span class="wd"><span style="--i:6">best.</span></span></h1>
+<p>I’m Leo. I design brands, websites, thumbnails, and I write video scripts.</p>
+<p>Tell me what you need, and we’ll get straight to work.</p>
+<div class="acts"><a class="btn full" href="contact/">Send me a message</a><a class="btn" href="#work">See the work</a></div></div>
+<div class="wall"><a href="#aldenmoor" class="w1"><img src="img/aldenmoor-emerald.webp" width="936" height="1200" alt="Aldenmoor name in pale letters beside a large carved emerald set in gold" fetchpriority=high decoding="async"></a><a href="#podcast" class="w2"><img src="img/podcast-1.webp" width="1280" height="720" alt="Thumbnail: The anger underneath, a torn engraving with red eyes behind it" fetchpriority=high decoding="async"></a><a href="#oddmere" class="w3"><img src="img/oddmere-truck.webp" width="1500" height="770" alt="White delivery truck with the Oddmere name, a table, a chair and a stool" fetchpriority=high decoding="async"></a><a href="#auberlin" class="w4"><img src="img/auberlin-post.webp" width="900" height="1125" alt="Auberlin Instagram post: a hand on a round tan leather bag" fetchpriority=high decoding="async"></a></div>
 </section>
-</div>
-<div class="terms"><div class="wrap">
-<section class="part" id="how"><h2>How it works</h2><div>
-<ol>
-<li>Tell me what you need and send the link or the file, if there is one. Please don’t send passwords.</li>
-<li>I tell you what I can do, what it costs and when it’s done. You get it in writing.</li>
-<li>If you say yes, you pay online and I get to work.</li>
-</ol>
-<p>Leo Builds is one person in Brazil. I do the work, and I’m responsible for the result. Website repairs and subtitle files are tested before you get them.</p>
-</div></section>
-<section class="part" id="refunds"><h2>Refunds and disputes</h2><div>
-<ul>
-<li>If I cannot deliver what we agreed, or cannot correct it, you get back what you paid for that step of the work. Our written agreement gives the details.</li>
-<li>Finished work that you accepted is not refunded because you change your mind.</li>
-<li>If a later step is cancelled or fails, an earlier step that was finished and accepted is not refunded automatically.</li>
-<li>For 14 calendar days after you accept the work, or after delivery of a website check, I correct faults in what we agreed, free. This does not cover new features, redesigns, changes you made or later changes by other companies.</li>
-</ul>
-<p>If you think a delivery or a payment is wrong, email me with the name of the job and what is wrong. You can still dispute the payment with your card company. Nothing here limits the rights that the law gives you.</p>
-</div></section>
-<section class="part" id="cancel"><h2>Cancellation</h2><div>
-<p>To cancel, send me an email.</p>
-<ul>
-<li>For jobs up to US$150 ordered directly from me: if you cancel before I deliver, you get back everything you paid for that work, whether I have started or not.</li>
-<li>After delivery, the rules under <a href="#refunds">Refunds and disputes</a> apply.</li>
-</ul>
-<p>There are no subscriptions, and no payment repeats by itself.</p>
-</div></section>
-<section class="part" id="payment"><h2>Payment</h2><div><p>Your written agreement says how much you pay, when and how. You can pay by card once we’ve agreed in writing, or by international bank transfer.</p></div></section>
-<section class="part" id="promotions"><h2>Promotions</h2><div><p>There are no promotions or discounts at the moment.</p></div></section>
-<section class="part" id="privacy"><h2>Privacy</h2><div>
-<p>This page has no forms, no cookies of its own and no visitor tracking. The company that hosts it may record technical details of a visit, such as the IP address.</p>
-<p>If you email me, I use your message to answer you and do the work. My email is with Google. Emails, files, text and pages may be processed by an online AI service, so please remove customer details and passwords first.</p>
-<p>If you pay by card, a payment company, Stripe, handles your card details, and I do not see your full card number. I keep written records of the agreement, delivery and payment. I do not sell your details. To ask what I hold about you, or to have it corrected or deleted, email me. I may have to keep some records, for example of payments, and Google, the AI service and the payment company keep data under their own rules.</p>
-</div></section>
-<section class="part" id="contact"><h2>Contact</h2><div>
-<p>Questions, support, refunds and cancellations: <a href="mailto:leobuilds.dev@gmail.com">leobuilds.dev@gmail.com</a></p>
-</div></section>
-</div></div>
+<section class="wrap" id="services"><h2>What I can do for you</h2>
+<p class="talk">Prices are open to discussion, so tell me your budget.</p>
+<div class="room"><div class="svc"><ul class="big"><li><div class="pic aldenmoor-envelope"><img src="img/aldenmoor-envelope.webp" width="1600" height="1200" alt="Aldenmoor gem logo and name on a dark green envelope" loading=lazy decoding="async"></div><div class="tx"><div><h3>Brand design</h3><p>A logo, colors and fonts that belong together, shown on the things you’ll really use.</p></div><div><p class="price">Starts at US$200</p><p class="small">Includes a one-page guide, so your next flyer matches.</p><a class="btn" href="contact/?about=brand-design" aria-label="I'm interested: Brand design">I’m interested</a></div></div></li><li><div class="pic website-card"><img src="img/website-card.webp" width="1600" height="800" alt="The Holdstill website on a computer and a phone" loading=lazy decoding="async"></div><div class="tx"><div><h3>Website design</h3><p>A website that looks good on a phone and a computer, designed and built for you.</p></div><div><p class="price">Starts at US$300</p><p class="small">That’s for one page. Online shops aren’t included.</p><a class="btn" href="contact/?about=website-design" aria-label="I'm interested: Website design">I’m interested</a></div></div></li></ul>
+<ul class="side a"><li><div class="pic podcast-1"><img src="img/podcast-1.webp" width="1280" height="720" alt="Thumbnail: The anger underneath, a torn engraving with red eyes behind it" loading=lazy decoding="async"></div><div class="tx"><div><h3>Thumbnails</h3><p>One strong picture and a few big words, so people pick your video.</p></div><div><p class="price">Starts at US$25</p><p class="small"></p><a class="btn" href="contact/?about=thumbnails" aria-label="I'm interested: Thumbnails">I’m interested</a></div></div></li><li><div class="pic script-page"><img src="img/script-page.webp" width="1000" height="929" alt="First page of the script: The Unwanted Boeing That Delta Couldn’t Resist" loading=lazy decoding="async"></div><div class="tx"><div><h3>Video scripts</h3><p>A YouTube documentary with its sources, or a short film for your product.</p></div><div><p class="price">Starts at US$60</p><p class="small">The price depends on the length.</p><a class="btn" href="contact/?about=video-scripts" aria-label="I'm interested: Video scripts">I’m interested</a></div></div></li><li><div class="pic check"><img src="img/check.webp" width="1000" height="533" alt="A website check: a phone page with two numbered faults and the fix for each" loading=lazy decoding="async"></div><div class="tx"><div><h3>Website check</h3><p>I go through your site and list what’s broken, with the exact fix for each problem.</p></div><div><p class="price">US$60</p><p class="small">Up to 10 public pages, no online shops. Ready in 3 business days.</p><a class="btn" href="contact/?about=website-check" aria-label="I'm interested: Website check">I’m interested</a></div></div></li></ul><ul class="side b"><li><div class="pic repair"><img src="img/repair.webp" width="1000" height="698" alt="Two phones side by side: the menu covering the page before, the page in order after" loading=lazy decoding="async"></div><div class="tx"><div><h3>Website repair</h3><p>A broken menu or a dead button? Send me the site’s files and I’ll fix it.</p></div><div><p class="price">Starts at US$25</p><p class="small">That’s for one fix, ready in 3 business days. More to fix? You get one price for all of it.</p><a class="btn" href="contact/?about=website-repair" aria-label="I'm interested: Website repair">I’m interested</a></div></div></li><li><div class="pic calculator"><img src="img/calculator.webp" width="1000" height="670" alt="Order calculator: brown mulch, 6 cubic yards, delivery, total $305.00" loading=lazy decoding="async"></div><div class="tx"><div><h3>Order calculator</h3><p>Your customers pick a material and an amount, and see the price with delivery.</p></div><div><p class="price">US$150</p><p class="small">For yards that sell mulch, gravel or soil by the cubic yard. Ready in 5 business days.</p><a class="btn" href="contact/?about=order-calculator" aria-label="I'm interested: Order calculator">I’m interested</a></div></div></li><li><div class="pic subtitles"><img src="img/subtitles.webp" width="1000" height="630" alt="The same moment of a cooking video with the wrong and the right subtitle" loading=lazy decoding="async"></div><div class="tx"><div><h3>Subtitles in sync</h3><p>Too early or too late? You get the file back with the timing right.</p></div><div><p class="price">US$15</p><p class="small">One file, up to 10 minutes, off by the same amount all the way. Ready in 1 day.</p><a class="btn" href="contact/?about=subtitles" aria-label="I'm interested: Subtitles in sync">I’m interested</a></div></div></li></ul></div></div></section>
+<section id="work"><div class="wrap head"><h2>Have a look</h2></div>
+<article id="aldenmoor" class="ald"><div class="set right2"><div class="it" data-s="0"><img src="img/aldenmoor-envelope.webp" width="1600" height="1200" alt="Aldenmoor gem logo and name on a dark green envelope" loading=lazy decoding="async"></div><div class="it" data-s="1"><img src="img/aldenmoor-jewels.webp" width="1600" height="1200" alt="Emerald pendant, ring and bracelet on beige and dark green" loading=lazy decoding="async"></div><div class="it" data-s="2"><img src="img/aldenmoor-website.webp" width="1600" height="1200" alt="Aldenmoor website on a computer and a phone, headline Made once, for you" loading=lazy decoding="async"></div></div><div class="cap"><h3>Aldenmoor, a jeweler</h3><p>Deep green and beige, so the jewelry gets all the shine.</p><div class="acts"><a class="btn" href="contact/?about=brand-design&amp;saw=aldenmoor" aria-label="I want something like this: Aldenmoor">I want something like this</a></div></div></article>
+<article id="holdstill" class="hold"><div class="stage"><div class="desk"><img src="img/holdstill-full.webp" width="1200" height="6427" alt="The Holdstill website: Nobody opened the app for your ad" loading=lazy decoding="async"></div><div class="phone"><img src="img/holdstill-full-phone.webp" width="400" height="6974" alt="The Holdstill website on a phone" loading=lazy decoding="async"></div></div><div class="cap"><h3>Holdstill, an ad agency</h3><p>A one-page website that puts the ads first.</p><div class="acts"><a class="btn" href="contact/?about=website-design&amp;saw=holdstill" aria-label="I want something like this: Holdstill">I want something like this</a><a class="more" href="holdstill/">Open the website</a></div></div></article>
+<article id="auberlin" class="aub"><div class="ban"><img src="img/auberlin-banner.webp" width="2200" height="917" alt="Auberlin website banner: Autumn Wool, a camel scarf over a dark roll neck" loading=lazy decoding="async"></div><div class="cap"><h3>Auberlin, a fashion boutique</h3><p>One autumn launch: the website banner and the Instagram post.</p><div class="acts"><a class="btn" href="contact/?about=brand-design&amp;saw=auberlin" aria-label="I want something like this: Auberlin">I want something like this</a></div></div><div class="post"><img src="img/auberlin-post.webp" width="900" height="1125" alt="Auberlin Instagram post: a hand on a round tan leather bag" loading=lazy decoding="async"></div></article>
+<article id="podcast" class="pod"><div class="cap"><h3>Six thumbnails</h3><p>Six videos, six different ideas.</p><div class="acts"><a class="btn" href="contact/?about=thumbnails&amp;saw=podcast" aria-label="I want something like this: your thumbnails">I want something like this</a></div></div><div class="set five"><div class="it" data-s="0"><img src="img/thumb-desert.webp" width="1280" height="720" alt="Thumbnail: a woman in a blue patterned scarf, only her eyes showing, and the words life at 50°C" loading=lazy decoding="async"></div><div class="it" data-s="1"><img src="img/thumb-debt.webp" width="1280" height="720" alt="Thumbnail: a person in a hat, seen from behind, and the words who owns your debt?" loading=lazy decoding="async"></div><div class="it" data-s="2"><img src="img/podcast-1.webp" width="1280" height="720" alt="Thumbnail: The anger underneath, a torn engraving with red eyes behind it" loading=lazy decoding="async"></div><div class="it" data-s="3"><img src="img/podcast-2.webp" width="1280" height="720" alt="Thumbnail: Stop fixing everyone, a hand straightening the last crooked letter" loading=lazy decoding="async"></div><div class="it" data-s="4"><img src="img/podcast-3.webp" width="1280" height="720" alt="Thumbnail: Alone, not lonely, an old portrait on purple" loading=lazy decoding="async"></div><div class="it" data-s="5"><img src="img/podcast-4.webp" width="1280" height="720" alt="Thumbnail: Can’t rest, the words creased on a blue bed sheet" loading=lazy decoding="async"></div></div></article>
+<div class="two"><article id="elmsund"><div class="set under2"><div class="it" data-s="0"><img src="img/elmsund-catalogue.webp" width="1300" height="882" alt="Elmsund catalogue with a turning chair on the cover" loading=lazy decoding="async"></div><div class="it" data-s="1"><img src="img/elmsund-wood.webp" width="1300" height="756" alt="The name Elmsund burnt into pale wood" loading=lazy decoding="async"></div><div class="it" data-s="2"><img src="img/elmsund-curtain.webp" width="1300" height="840" alt="The name Elmsund printed on a light curtain" loading=lazy decoding="async"></div></div><div class="cap"><h3>Elmsund, quiet furniture</h3><p>Solid wood, few words and a lot of white space.</p><div class="acts"><a class="btn" href="contact/?about=brand-design&amp;saw=elmsund" aria-label="I want something like this: Elmsund">I want something like this</a></div></div></article>
+<article id="oddmere"><div class="set under2"><div class="it" data-s="0"><img src="img/oddmere-truck.webp" width="1500" height="770" alt="White delivery truck with the Oddmere name, a table, a chair and a stool" loading=lazy decoding="async"></div><div class="it" data-s="1"><img src="img/oddmere-leaflets.webp" width="1500" height="811" alt="Oddmere instruction leaflets on a wooden table: 1. Sit down." loading=lazy decoding="async"></div><div class="it" data-s="2"><img src="img/oddmere-box.webp" width="1300" height="667" alt="A parcel with an Oddmere label: One stool. No assembly." loading=lazy decoding="async"></div></div><div class="cap"><h3>Oddmere, furniture with a sense of humor</h3><p>“Three legs don’t wobble.” Big letters, plain talk, and the truck to match.</p><div class="acts"><a class="btn" href="contact/?about=brand-design&amp;saw=oddmere" aria-label="I want something like this: Oddmere">I want something like this</a></div></div></article></div>
+<article id="boeing" class="boe"><div class="sheet"><img src="img/script-page.webp" width="1000" height="929" alt="First page of the script: The Unwanted Boeing That Delta Couldn’t Resist" loading=lazy decoding="async"></div><div class="read"><blockquote><p>On May 23rd, 2006, thousands of workers, retirees and guests turned out at a Boeing factory in Long Beach, California, to see off two small jets. They were the last 717s anyone would ever build. Boeing had made 156 of them, and the city had figured that about 750 people could lose their jobs.</p></blockquote><div class="cap"><h3>The Boeing nobody wanted</h3><p>A documentary script about the 717, and how 88 of them ended up at Delta.</p><div class="acts"><a class="btn" href="contact/?about=video-scripts&amp;saw=boeing" aria-label="I want something like this: the Boeing script">I want something like this</a><a class="more" href="documentary-script/Sample-Script-Boeing-717.pdf">Read the script</a></div></div></div></article>
+<div class="three"><article id="phone-menu"><div class="ba"><span>Before</span><span>After</span></div><div class="fr"><img src="img/repair.webp" width="1000" height="698" alt="Two phones side by side: the menu covering the page before, the page in order after" loading=lazy decoding="async"></div><div class="cap"><h3>A phone menu that opens again</h3><p>Before and after: the menu covered the page, and the headline was cut off.</p><div class="acts"><a class="btn" href="contact/?about=website-repair&amp;saw=phone-menu" aria-label="I want something like this: the phone menu repair">I want something like this</a></div></div></article>
+<article id="syrup"><div class="ba"><span>Before</span><span>After</span></div><div class="fr"><img src="img/subtitles.webp" width="1000" height="630" alt="The same moment of a cooking video with the wrong and the right subtitle" loading=lazy decoding="async"></div><div class="cap"><h3>Subtitles, 8 seconds late</h3><p>Now you read about the syrup while it’s being poured.</p><div class="acts"><a class="btn" href="contact/?about=subtitles&amp;saw=syrup" aria-label="I want something like this: the subtitle fix">I want something like this</a></div></div></article>
+<article id="mulch"><div class="ba"><span>What the customer sees</span></div><div class="fr"><img src="img/calculator.webp" width="1000" height="670" alt="Order calculator: brown mulch, 6 cubic yards, delivery, total $305.00" loading=lazy decoding="async"></div><div class="cap"><h3>Mulch, priced in seconds</h3><p>Six yards, delivered eight miles away: US$305.</p><div class="acts"><a class="btn" href="contact/?about=order-calculator&amp;saw=mulch" aria-label="I want something like this: the mulch calculator">I want something like this</a></div></div></article></div>
+<div class="wrap note"><p>The brands here are concepts I made up. The Boeing script is about real aircraft; Boeing and Delta had no part in it.</p><p>Photos: Cleveland Museum of Art, freestocks.org, The Metropolitan Museum of Art, Wikimedia Commons, Unsplash, Nappy, Burst.</p></div>
+</section>
+<section class="wrap" id="how"><h2>How it works</h2>
+<ol class="steps"><li><h3>You tell me what you need.</h3><p>A few lines are enough. Add a link or a file if you have one.</p></li><li><h3>We plan it together.</h3><p>We decide what to make, what it costs and when it’s ready.</p></li><li><h3>I start right away.</h3><p>As soon as the plan and the payment are settled, I get to work.</p></li></ol>
+<p class="ours">We’ve developed our own AI tools and scripts for our workflow, and we test the results before you get them.</p></section>
+<section class="end wrap"><h2>What are you working on?</h2><a class="btn full" href="contact/">Send me a message</a></section>
 </main>
-<footer class="wrap"><p>Leo Builds, Brazil. Last updated 29 December 2026.</p></footer>
+<footer class="foot"><p>Leo Builds, Brazil</p><p><a href="mailto:leobuilds.dev@gmail.com">leobuilds.dev@gmail.com</a></p><p><a href="terms/">Terms and privacy</a></p></footer>
+<script src="move.js"></script><script>if(location.protocol=='file:')document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(!/^(#|[a-z]+:)/.test(h))a.setAttribute('href',h.replace(/(^|\/)(?=$|[?#])/,'$1index.html'))})</script>
 </body>
 </html>
